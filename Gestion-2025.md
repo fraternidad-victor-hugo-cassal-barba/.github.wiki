@@ -1,10 +1,10 @@
 
 |#  | Nombre                     | Enero.  | Febrero | Marzo.| Abril | Marzo.| Abril | Mayo | Junio| Julio | Agosto | Septiembre | Octubre | Noviembre | Diciembre |
 |---|----------------------------|---------|---------|-------|-------|-------|-------|------|------|-------|--------|------------|---------|-----------|-----------|
-|1  |Alberto Cassasl herbas      | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
-|2  |Juan carlos gonzales        | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
-|3  |Enrique parada              | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
-|4  |Mario Sandoval.             | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
+|1  |Alberto Cassasl herbas      | 70      |         |       |       |       |       |      |      |       |        |            |         |           |           |
+|2  |Juan carlos gonzales        |         |         |       |       |       |       |      |      |       |        |            |         |           |           |
+|3  |Enrique parada              |         |         |       |       |       |       |      |      |       |        |            |         |           |           |
+|4  |Mario Sandoval.             |         |         |       |       |       |       |      |      |       |        |            |         |           |           |
 |5  |Bruno parada.               | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
 |6  |jose Cuellar.               | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
 |7  |Luis Alberto Rojas          | X       |         |       |       |       |       |      |      |       |        |            |         |           |           |
